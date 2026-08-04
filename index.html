@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Button's Factory</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/prismjs/themes/prism-tomorrow.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style/mian.css" />
+  </head>
+  <body>
+    <header>
+      <h1>
+        <i class="fa-solid fa-toggle-off"></i>
+        The Button Factory
+      </h1>
+      <div>
+        <button class="head-but" onclick="home()">HOME</button>
+        <button class="head-but" onclick="builder()">GET CODE</button>
+        <button class="head-but" onclick="about()">ABOUT</button>
+        <input type="search" placeholder="search buttons..." id="" />
+        <button><i class="fa-solid fa-magnifying-glass"></i></button>
+      </div>
+    </header>
+
+    <section id="about" class="about">
+      <h2>About The Button Factory</h2>
+      <p>
+        Welcome to <span class="primary">The Button Factory</span> — a growing
+        collection of modern, responsive, and production-ready button designs
+        built for developers, designers, and creators.
+      </p>
+
+      <p>
+        Every button on this website comes with a live preview, clean source
+        code, and one-click copy, so you can spend less time building UI from
+        scratch and more time creating great projects.
+      </p>
+
+      <p>
+        Whether you're working on a portfolio, landing page, dashboard,
+        e-commerce site, or your next big idea, you'll find buttons that are
+        easy to customize and ready to use.
+      </p>
+
+      <h3>What You'll Find</h3>
+      <p><span class="highlight">✔</span> Modern Button Designs</p>
+      <p><span class="highlight">✔</span> Hover & Click Animations</p>
+      <p><span class="highlight">✔</span> Pure HTML & CSS Components</p>
+      <p><span class="highlight">✔</span> Copy-Paste Ready Code</p>
+      <p><span class="highlight">✔</span> Beginner Friendly Examples</p>
+      <p><span class="highlight">✔</span> New Components Added Regularly</p>
+
+      <h3>Why This Website?</h3>
+      <p>
+        There are plenty of websites with UI components—but many are overloaded
+        with ads, require frameworks, or make it difficult to find something
+        simple.
+      </p>
+
+      <p>
+        <span class="primary">The Button Factory</span> focuses on one goal:
+        Fast, clean, and beautiful buttons that you can use immediately.
+      </p>
+
+      <p>
+        No unnecessary setup. No complicated configuration. Just open, copy,
+        customize, and build.
+      </p>
+
+      <h3>Built by Nevo</h3>
+      <p>
+        This project is independently created and maintained by
+        <span class="primary">Nevo</span> with the goal of helping developers
+        build better interfaces faster.
+      </p>
+
+      <p>
+        If you enjoy this project, consider following the journey on GitHub,
+        Instagram, or YouTube. Your support helps new components, updates, and
+        features arrive even faster.
+      </p>
+
+      <p>
+        <span class="footer-text"
+          >Thanks for visiting The Button Factory. Happy coding! 🚀</span
+        >
+      </p>
+    </section>
+
+    <main id="main">
+      <h2>Button Library: (50+ Styles)</h2>
+
+      <section class="content" id="content"></section>
+
+      <aside id="build" class="build">
+        <div>
+          <h3>Get Code</h3>
+          <button onclick="cutBuild()">
+            <span class="material-symbols-outlined">close</span>
+          </button>
+        </div>
+
+        <div class="copy-code">
+          <h3>HTML</h3>
+          <button class="copy-btn">
+            <span class="material-symbols-outlined" onclick="copyHtml()"
+              >content_copy</span
+            >
+          </button>
+          <pre>
+            <code class="language-html" id="button-html"></code>
+                    
+           </pre>
+          <h3>CSS</h3>
+
+          <button class="copy-btn">
+            <span class="material-symbols-outlined" onclick="copyCss()"
+              >content_copy</span
+            >
+          </button>
+          <pre>
+            <code class="language-css" id="button-css"></code> 
+</pre>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <h4>
+        Button Factory <span>.by nevo | Created for Developers | 2026</span>
+      </h4>
+
+      <div>
+        <a href="">
+          <i class="fa-brands fa-github"></i>
+        </a>
+        <a href="">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="">
+          <i class="fa-brands fa-youtube"></i>
+        </a>
+      </div>
+    </footer>
+
+    <script src="script/all-buttons.js"></script>
+    <script src="script/buttons.js"></script>
+    <script src="script/main.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-css.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-javascript.min.js"></script>
+  </body>
+</html>
