@@ -28,6 +28,12 @@
 </script>
   </head>
   <body>
+
+<section id="loading-screen" class="loading-screen">
+  <h1 id="loading-text" style="color: black;">Loading...</h1>
+  <div class="loading-bar"></div>
+</section>
+
     <header>
       <h1>
         <i class="fa-solid fa-toggle-off"></i>
@@ -39,7 +45,6 @@
         <button class="head-but" onclick="about()">ABOUT</button>
         <input type="search" placeholder="search buttons..." id="search-input" />
       </div>
-      <button onclick="search()"><i class="fa-solid fa-magnifying-glass"></i></button>
     </header>
 
     <section id="about" class="about">
@@ -166,6 +171,7 @@
     <script src="script/all-buttons.js"></script>
     <script src="script/buttons.js"></script>
     <script src="script/main.js"></script>
+    <script src="script/search.js"></script>
 
     <script src="https://cdn.jsdelivr.net/npm/prismjs/prism.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/prismjs/components/prism-css.min.js"></script>

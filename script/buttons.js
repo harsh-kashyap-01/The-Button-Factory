@@ -1,6 +1,457 @@
 
 let buttons = {
 
+
+  // ==========================================
+  // 1. NEON & CYBERPUNK (1-15)
+  // ==========================================
+  neonCyberBlue: {
+    html: "CYBER_BLUE",
+    css: `background: #030712;\ncolor: #38bdf8;\nborder: 2px solid #38bdf8;\npadding: 12px 28px;\nfont-weight: 800;\nbox-shadow: 0 0 15px rgba(56, 189, 248, 0.6);\ncursor: pointer;`
+  },
+  neonCyberPurple: {
+    html: "VOID_WALKER",
+    css: `background: #090514;\ncolor: #a855f7;\nborder: 2px solid #a855f7;\npadding: 12px 28px;\nfont-weight: 800;\nbox-shadow: 0 0 15px rgba(168, 85, 247, 0.6);\ncursor: pointer;`
+  },
+  neonCyberPink: {
+    html: "OVERCHARGE",
+    css: `background: #14030c;\ncolor: #ec4899;\nborder: 2px solid #ec4899;\npadding: 12px 28px;\nfont-weight: 800;\nbox-shadow: 0 0 15px rgba(236, 72, 153, 0.6);\ncursor: pointer;`
+  },
+  neonCyberGreen: {
+    html: "TOXIC_PULSE",
+    css: `background: #021408;\ncolor: #22c55e;\nborder: 2px solid #22c55e;\npadding: 12px 28px;\nfont-weight: 800;\nbox-shadow: 0 0 15px rgba(34, 197, 94, 0.6);\ncursor: pointer;`
+  },
+  neonCyberYellow: {
+    html: "RAD_OUT",
+    css: `background: #141102;\ncolor: #eab308;\nborder: 2px solid #eab308;\npadding: 12px 28px;\nfont-weight: 800;\nbox-shadow: 0 0 15px rgba(234, 179, 8, 0.6);\ncursor: pointer;`
+  },
+  cyberDoubleCyan: {
+    html: "DUAL_PHASE",
+    css: `background: #000000;\ncolor: #06b6d4;\nborder: 3px double #06b6d4;\npadding: 10px 26px;\nfont-weight: 800;\nletter-spacing: 1px;\ncursor: pointer;`
+  },
+  cyberCutRed: {
+    html: "OVERRIDE_X",
+    css: `background: #dc2626;\ncolor: #ffffff;\nborder: none;\npadding: 12px 30px;\nclip-path: polygon(10px 0, 100% 0, 100% calc(100% - 10px), calc(100% - 10px) 100%, 0 100%, 0 10px);\nfont-weight: 900;\ncursor: pointer;`
+  },
+  cyberCutEmerald: {
+    html: "SYS_ONLINE",
+    css: `background: #059669;\ncolor: #ffffff;\nborder: none;\npadding: 12px 30px;\nclip-path: polygon(0 0, calc(100% - 12px) 0, 100% 12px, 100% 100%, 12px 100%, 0 calc(100% - 12px));\nfont-weight: 900;\ncursor: pointer;`
+  },
+  cyberGlassBorder: {
+    html: "HOLO_INTERFACE",
+    css: `background: rgba(14, 165, 233, 0.08);\ncolor: #38bdf8;\nborder: 1px solid rgba(56, 189, 248, 0.5);\npadding: 12px 28px;\nbox-shadow: inset 0 0 12px rgba(56, 189, 248, 0.2);\nletter-spacing: 1px;\ncursor: pointer;`
+  },
+  cyberTerminalDark: {
+    html: "cat ./launch.sh",
+    css: `background: #1e1e2e;\ncolor: #a6e3a1;\nborder: 1px solid #313244;\npadding: 10px 22px;\nfont-family: monospace;\nfont-size: 14px;\ncursor: pointer;`
+  },
+  cyberDottedGlow: {
+    html: "GRID_NODE",
+    css: `background: #0f172a;\ncolor: #38bdf8;\nborder: 2px dotted #0284c7;\npadding: 10px 24px;\nfont-weight: 700;\nbox-shadow: 0 0 10px rgba(56, 189, 248, 0.3);\ncursor: pointer;`
+  },
+  cyberPillGlow: {
+    html: "PLASMA CORE",
+    css: `background: #020617;\ncolor: #f43f5e;\nborder: 1px solid #f43f5e;\npadding: 12px 32px;\nborder-radius: 999px;\nbox-shadow: 0 0 15px rgba(244, 63, 94, 0.5);\ncursor: pointer;`
+  },
+  cyberScanline: {
+    html: "SCANNING...",
+    css: `background: #000000;\ncolor: #a855f7;\nborder: 1px solid #a855f7;\npadding: 12px 28px;\nfont-weight: 800;\nletter-spacing: 2px;\nbox-shadow: 0 0 8px rgba(168, 85, 247, 0.4);\ncursor: pointer;`
+  },
+  cyberBrutalOrange: {
+    html: "SECTOR_9",
+    css: `background: #f97316;\ncolor: #000000;\nborder: 2px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 4px 4px 0 #000000;\ncursor: pointer;`
+  },
+  cyberLaserEdge: {
+    html: "LASER_BEAM",
+    css: `background: transparent;\ncolor: #22d3ee;\nborder: 2px solid #22d3ee;\npadding: 12px 28px;\nfont-weight: 800;\nbox-shadow: inset 0 0 10px #22d3ee, 0 0 10px #22d3ee;\ncursor: pointer;`
+  },
+
+  // ==========================================
+  // 2. GLASSMORPHISM & FROSTED UI (16-30)
+  // ==========================================
+  glassFrostedDarkSlate: {
+    html: "Glass Slate",
+    css: `background: rgba(30, 41, 59, 0.6);\nbackdrop-filter: blur(12px);\nborder: 1px solid rgba(255, 255, 255, 0.12);\ncolor: #f8fafc;\npadding: 12px 28px;\nborder-radius: 10px;\ncursor: pointer;`
+  },
+  glassFrostedUltraClear: {
+    html: "Glass Pure",
+    css: `background: rgba(255, 255, 255, 0.2);\nbackdrop-filter: blur(16px);\nborder: 1px solid rgba(255, 255, 255, 0.4);\ncolor: #ffffff;\npadding: 12px 28px;\nborder-radius: 10px;\ncursor: pointer;`
+  },
+  glassSkyBlueTint: {
+    html: "Glass Sky",
+    css: `background: rgba(56, 189, 248, 0.15);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(56, 189, 248, 0.3);\ncolor: #bae6fd;\npadding: 12px 28px;\nborder-radius: 8px;\ncursor: pointer;`
+  },
+  glassEmeraldTint: {
+    html: "Glass Mint",
+    css: `background: rgba(16, 185, 129, 0.15);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(16, 185, 129, 0.3);\ncolor: #a7f3d0;\npadding: 12px 28px;\nborder-radius: 8px;\ncursor: pointer;`
+  },
+  glassPurpleTint: {
+    html: "Glass Violet",
+    css: `background: rgba(168, 85, 247, 0.15);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(168, 85, 247, 0.3);\ncolor: #ddd6fe;\npadding: 12px 28px;\nborder-radius: 8px;\ncursor: pointer;`
+  },
+  glassRoseTint: {
+    html: "Glass Rose",
+    css: `background: rgba(244, 63, 94, 0.15);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(244, 63, 94, 0.3);\ncolor: #fecdd3;\npadding: 12px 28px;\nborder-radius: 8px;\ncursor: pointer;`
+  },
+  glassAmberTint: {
+    html: "Glass Gold",
+    css: `background: rgba(245, 158, 11, 0.15);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(245, 158, 11, 0.3);\ncolor: #fef3c7;\npadding: 12px 28px;\nborder-radius: 8px;\ncursor: pointer;`
+  },
+  glassIndigoTint: {
+    html: "Glass Indigo",
+    css: `background: rgba(99, 102, 241, 0.15);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(99, 102, 241, 0.3);\ncolor: #c7d2fe;\npadding: 12px 28px;\nborder-radius: 8px;\ncursor: pointer;`
+  },
+  glassCapsuleFrosted: {
+    html: "Glass Capsule",
+    css: `background: rgba(255, 255, 255, 0.08);\nbackdrop-filter: blur(12px);\nborder: 1px solid rgba(255, 255, 255, 0.2);\ncolor: #ffffff;\npadding: 12px 32px;\nborder-radius: 999px;\ncursor: pointer;`
+  },
+  glassSquareSharpEdge: {
+    html: "Glass Tile",
+    css: `background: rgba(255, 255, 255, 0.05);\nbackdrop-filter: blur(8px);\nborder: 1px solid rgba(255, 255, 255, 0.15);\ncolor: #e2e8f0;\npadding: 12px 28px;\nborder-radius: 2px;\ncursor: pointer;`
+  },
+  glassElevatedShadow: {
+    html: "Glass Float",
+    css: `background: rgba(255, 255, 255, 0.12);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(255, 255, 255, 0.25);\ncolor: #ffffff;\npadding: 12px 28px;\nborder-radius: 12px;\nbox-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);\ncursor: pointer;`
+  },
+  glassNeonCyanSpark: {
+    html: "Glass Spark",
+    css: `background: rgba(6, 182, 212, 0.1);\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(6, 182, 212, 0.5);\ncolor: #22d3ee;\npadding: 12px 28px;\nborder-radius: 10px;\nbox-shadow: 0 0 15px rgba(6, 182, 212, 0.25);\ncursor: pointer;`
+  },
+  glassGradientSoft: {
+    html: "Glass Overlay",
+    css: `background: linear-gradient(135deg, rgba(255,255,255,0.18), rgba(255,255,255,0.06));\nbackdrop-filter: blur(10px);\nborder: 1px solid rgba(255,255,255,0.25);\ncolor: #ffffff;\npadding: 12px 28px;\nborder-radius: 8px;\ncursor: pointer;`
+  },
+  glassSubtleBorder: {
+    html: "Glass Subtle",
+    css: `background: rgba(255, 255, 255, 0.03);\nbackdrop-filter: blur(6px);\nborder: 1px solid rgba(255, 255, 255, 0.12);\ncolor: #cbd5e1;\npadding: 10px 24px;\nborder-radius: 6px;\ncursor: pointer;`
+  },
+  glassDeepObsidian: {
+    html: "Deep Frost",
+    css: `background: rgba(15, 23, 42, 0.8);\nbackdrop-filter: blur(24px);\nborder: 1px solid rgba(255, 255, 255, 0.15);\ncolor: #f1f5f9;\npadding: 12px 28px;\nborder-radius: 10px;\ncursor: pointer;`
+  },
+
+  // ==========================================
+  // 3. 3D & TACTILE PUSH BUTTONS (31-45)
+  // ==========================================
+  push3DGreenEmerald: {
+    html: "CONFIRM 3D",
+    css: `background: #10b981;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 800;\nbox-shadow: 0 6px 0 #047857;\ncursor: pointer;`
+  },
+  push3DBlueRoyal: {
+    html: "SUBMIT 3D",
+    css: `background: #2563eb;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 800;\nbox-shadow: 0 6px 0 #1d4ed8;\ncursor: pointer;`
+  },
+  push3DRedDanger: {
+    html: "DELETE 3D",
+    css: `background: #dc2626;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 800;\nbox-shadow: 0 6px 0 #991b1b;\ncursor: pointer;`
+  },
+  push3DPurpleViolet: {
+    html: "UPGRADE 3D",
+    css: `background: #9333ea;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 800;\nbox-shadow: 0 6px 0 #6b21a8;\ncursor: pointer;`
+  },
+  push3DYellowAmber: {
+    html: "WARNING 3D",
+    css: `background: #d97706;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 800;\nbox-shadow: 0 6px 0 #92400e;\ncursor: pointer;`
+  },
+  push3DPillCyan: {
+    html: "LAUNCH PILL",
+    css: `background: #0891b2;\ncolor: #ffffff;\nborder: none;\npadding: 12px 32px;\nborder-radius: 999px;\nfont-weight: 800;\nbox-shadow: 0 6px 0 #155e75;\ncursor: pointer;`
+  },
+  neumorphInsetSoftLight: {
+    html: "Soft Inset",
+    css: `background: #f1f5f9;\ncolor: #334155;\nborder: none;\npadding: 12px 28px;\nborder-radius: 12px;\nbox-shadow: inset 3px 3px 6px #cbd5e1, inset -3px -3px 6px #ffffff;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  neumorphOutsetRaisedLight: {
+    html: "Soft Raised",
+    css: `background: #f1f5f9;\ncolor: #334155;\nborder: none;\npadding: 12px 28px;\nborder-radius: 12px;\nbox-shadow: 6px 6px 12px #cbd5e1, -6px -6px 12px #ffffff;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  neumorphInsetDarkSlate: {
+    html: "Inset Dark",
+    css: `background: #0f172a;\ncolor: #38bdf8;\nborder: none;\npadding: 12px 28px;\nborder-radius: 12px;\nbox-shadow: inset 3px 3px 6px #020617, inset -3px -3px 6px #1e293b;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  neumorphOutsetDarkSlate: {
+    html: "Raised Dark",
+    css: `background: #0f172a;\ncolor: #f8fafc;\nborder: none;\npadding: 12px 28px;\nborder-radius: 12px;\nbox-shadow: 6px 6px 12px #020617, -6px -6px 12px #1e293b;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  clayBubbleRose: {
+    html: "Clay Bubble",
+    css: `background: #e11d48;\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 20px;\nbox-shadow: inset -4px -4px 8px rgba(0,0,0,0.25), inset 4px 4px 8px rgba(255,255,255,0.4);\nfont-weight: 800;\ncursor: pointer;`
+  },
+  clayBubbleIndigo: {
+    html: "Clay Indigo",
+    css: `background: #4f46e5;\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 20px;\nbox-shadow: inset -4px -4px 8px rgba(0,0,0,0.25), inset 4px 4px 8px rgba(255,255,255,0.4);\nfont-weight: 800;\ncursor: pointer;`
+  },
+  clayBubbleTeal: {
+    html: "Clay Teal",
+    css: `background: #0d9488;\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 20px;\nbox-shadow: inset -4px -4px 8px rgba(0,0,0,0.25), inset 4px 4px 8px rgba(255,255,255,0.4);\nfont-weight: 800;\ncursor: pointer;`
+  },
+  tactileSlateBlock: {
+    html: "Tactile Block",
+    css: `background: #334155;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 4px;\nbox-shadow: 0 4px 0 #0f172a;\nfont-weight: 700;\ncursor: pointer;`
+  },
+  elevatedWhiteClean: {
+    html: "Elevated Clean",
+    css: `background: #ffffff;\ncolor: #0f172a;\nborder: none;\npadding: 12px 28px;\nborder-radius: 10px;\nbox-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);\nfont-weight: 600;\ncursor: pointer;`
+  },
+
+  // ==========================================
+  // 4. RETRO & BRUTALIST STYLES (46-60)
+  // ==========================================
+  brutalistYellowPop: {
+    html: "BRUTAL_YEL",
+    css: `background: #eab308;\ncolor: #000000;\nborder: 3px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 5px 5px 0 #000000;\ncursor: pointer;`
+  },
+  brutalistCyanPop: {
+    html: "BRUTAL_CYN",
+    css: `background: #06b6d4;\ncolor: #000000;\nborder: 3px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 5px 5px 0 #000000;\ncursor: pointer;`
+  },
+  brutalistPinkPop: {
+    html: "BRUTAL_PNK",
+    css: `background: #ec4899;\ncolor: #ffffff;\nborder: 3px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 5px 5px 0 #000000;\ncursor: pointer;`
+  },
+  brutalistGreenPop: {
+    html: "BRUTAL_GRN",
+    css: `background: #22c55e;\ncolor: #000000;\nborder: 3px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 5px 5px 0 #000000;\ncursor: pointer;`
+  },
+  brutalistWhitePop: {
+    html: "BRUTAL_WHT",
+    css: `background: #ffffff;\ncolor: #000000;\nborder: 3px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 5px 5px 0 #000000;\ncursor: pointer;`
+  },
+  brutalistPillPurple: {
+    html: "POP CAPSULE",
+    css: `background: #9333ea;\ncolor: #ffffff;\nborder: 3px solid #000000;\npadding: 12px 32px;\nborder-radius: 999px;\nfont-weight: 900;\nbox-shadow: 4px 4px 0 #000000;\ncursor: pointer;`
+  },
+  pixel8BitRed: {
+    html: "START GAME",
+    css: `background: #dc2626;\ncolor: #ffffff;\nborder: 4px solid #000000;\npadding: 10px 22px;\nfont-family: monospace;\nfont-weight: bold;\nbox-shadow: 4px 4px 0 #000000;\ncursor: pointer;`
+  },
+  pixel8BitYellow: {
+    html: "INSERT COIN",
+    css: `background: #ca8a04;\ncolor: #000000;\nborder: 4px solid #000000;\npadding: 10px 22px;\nfont-family: monospace;\nfont-weight: bold;\nbox-shadow: 4px 4px 0 #000000;\ncursor: pointer;`
+  },
+  synthwavePinkGlow: {
+    html: "SYNTH WAVE",
+    css: `background: #1e1b4b;\ncolor: #f472b6;\nborder: 2px solid #f472b6;\npadding: 12px 28px;\nfont-weight: 800;\nbox-shadow: 0 0 12px #f472b6;\ncursor: pointer;`
+  },
+  vintageCreamBadge: {
+    html: "Vintage Touch",
+    css: `background: #fef3c7;\ncolor: #78350f;\nborder: 2px solid #b45309;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 700;\ncursor: pointer;`
+  },
+  memphisPopBlueBox: {
+    html: "POP ART!",
+    css: `background: #2563eb;\ncolor: #ffffff;\nborder: 3px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 5px 5px 0 #facc15;\ncursor: pointer;`
+  },
+  comicDashedSticker: {
+    html: "EXPLODE ★",
+    css: `background: #e11d48;\ncolor: #ffffff;\nborder: 2px dashed #ffffff;\npadding: 10px 24px;\nborder-radius: 50px;\nfont-weight: 800;\ncursor: pointer;`
+  },
+  retroDottedCyan: {
+    html: "DOT MATRIX",
+    css: `background: #020617;\ncolor: #38bdf8;\nborder: 2px dotted #0284c7;\npadding: 10px 24px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  brutalistPurplePop: {
+    html: "BRUTAL_PRP",
+    css: `background: #7e22ce;\ncolor: #ffffff;\nborder: 3px solid #000000;\npadding: 12px 28px;\nfont-weight: 900;\nbox-shadow: 5px 5px 0 #000000;\ncursor: pointer;`
+  },
+  pixel8BitGreen: {
+    html: "LEVEL UP ↑",
+    css: `background: #16a34a;\ncolor: #ffffff;\nborder: 4px solid #000000;\npadding: 10px 22px;\nfont-family: monospace;\nfont-weight: bold;\nbox-shadow: 4px 4px 0 #000000;\ncursor: pointer;`
+  },
+
+  // ==========================================
+  // 5. CALL TO ACTION (CTA) & GRADIENTS (61-75)
+  // ==========================================
+  ctaSunsetGradient: {
+    html: "Get Started Now",
+    css: `background: linear-gradient(135deg, #ff7e5f, #feb47b);\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 8px;\nfont-weight: 700;\nbox-shadow: 0 4px 15px rgba(255,126,95,0.4);\ncursor: pointer;`
+  },
+  ctaPurplePinkGradient: {
+    html: "Upgrade Pro ⚡",
+    css: `background: linear-gradient(135deg, #9333ea, #db2777);\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 8px;\nfont-weight: 700;\nbox-shadow: 0 4px 15px rgba(147,51,234,0.4);\ncursor: pointer;`
+  },
+  ctaOceanGradient: {
+    html: "Launch Project 🚀",
+    css: `background: linear-gradient(135deg, #0891b2, #2563eb);\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 8px;\nfont-weight: 700;\nbox-shadow: 0 4px 15px rgba(8,145,178,0.4);\ncursor: pointer;`
+  },
+  ctaEmeraldGradient: {
+    html: "Download Free",
+    css: `background: linear-gradient(135deg, #059669, #10b981);\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 8px;\nfont-weight: 700;\nbox-shadow: 0 4px 15px rgba(5,150,105,0.4);\ncursor: pointer;`
+  },
+  ctaFieryGradient: {
+    html: "Claim Access",
+    css: `background: linear-gradient(135deg, #dc2626, #ea580c);\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 8px;\nfont-weight: 700;\nbox-shadow: 0 4px 15px rgba(220,38,38,0.4);\ncursor: pointer;`
+  },
+  ctaOrangeBuyNow: {
+    html: "Buy Now - $29",
+    css: `background: #ea580c;\ncolor: #ffffff;\nborder: none;\npadding: 14px 36px;\nborder-radius: 8px;\nfont-weight: 800;\nfont-size: 15px;\nbox-shadow: 0 4px 12px rgba(234,88,12,0.35);\ncursor: pointer;`
+  },
+  ctaGoldCheckout: {
+    html: "Checkout 💳",
+    css: `background: linear-gradient(180deg, #eab308, #ca8a04);\ncolor: #422006;\nborder: 1px solid #854d0e;\npadding: 14px 32px;\nborder-radius: 6px;\nfont-weight: 800;\ncursor: pointer;`
+  },
+  ctaGreenAddCart: {
+    html: "Add To Cart 🛒",
+    css: `background: #15803d;\ncolor: #ffffff;\nborder: none;\npadding: 14px 32px;\nborder-radius: 8px;\nfont-weight: 700;\nbox-shadow: 0 4px 12px rgba(21,128,61,0.35);\ncursor: pointer;`
+  },
+  ctaBluePillPrimary: {
+    html: "Start Free Trial",
+    css: `background: #1d4ed8;\ncolor: #ffffff;\nborder: none;\npadding: 14px 36px;\nborder-radius: 999px;\nfont-weight: 700;\nbox-shadow: 0 4px 14px rgba(29,78,216,0.4);\ncursor: pointer;`
+  },
+  ctaCyanPillGlow: {
+    html: "Explore Features ➔",
+    css: `background: #0e7490;\ncolor: #ffffff;\nborder: none;\npadding: 14px 36px;\nborder-radius: 999px;\nfont-weight: 700;\nbox-shadow: 0 0 20px rgba(14,116,144,0.5);\ncursor: pointer;`
+  },
+  ctaDarkGoldLuxury: {
+    html: "Join VIP Waitlist",
+    css: `background: #020617;\ncolor: #fef08a;\nborder: 1px solid #ca8a04;\npadding: 14px 32px;\nborder-radius: 8px;\nfont-weight: 700;\ncursor: pointer;`
+  },
+  ctaDiscordBrand: {
+    html: "Join Discord Community",
+    css: `background: #5865f2;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  ctaGitHubDarkBrand: {
+    html: "★ Star on GitHub",
+    css: `background: #181717;\ncolor: #ffffff;\nborder: 1px solid #30363d;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  ctaSubscribeRedBrand: {
+    html: "SUBSCRIBE NOW",
+    css: `background: #b91c1c;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nborder-radius: 4px;\nfont-weight: 800;\nletter-spacing: 1px;\ncursor: pointer;`
+  },
+  ctaAppStoreDarkBrand: {
+    html: "Download on App Store",
+    css: `background: #000000;\ncolor: #ffffff;\nborder: 1px solid #27272a;\npadding: 12px 26px;\nborder-radius: 8px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+
+  // ==========================================
+  // 6. MINIMAL & OUTLINE VARIATIONS (76-90)
+  // ==========================================
+  minimalWhiteSlateBorder: {
+    html: "Clean Outline",
+    css: `background: transparent;\ncolor: #f8fafc;\nborder: 1px solid #334155;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalCyanOutline: {
+    html: "Cyan Outline",
+    css: `background: transparent;\ncolor: #06b6d4;\nborder: 1px solid #06b6d4;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalEmeraldOutline: {
+    html: "Mint Outline",
+    css: `background: transparent;\ncolor: #10b981;\nborder: 1px solid #10b981;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalPurpleOutline: {
+    html: "Purple Outline",
+    css: `background: transparent;\ncolor: #a855f7;\nborder: 1px solid #a855f7;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalRoseOutline: {
+    html: "Rose Outline",
+    css: `background: transparent;\ncolor: #f43f5e;\nborder: 1px solid #f43f5e;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalDashedFileDrop: {
+    html: "+ Drag & Drop File",
+    css: `background: transparent;\ncolor: #64748b;\nborder: 2px dashed #334155;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalTextUnderlineLink: {
+    html: "Read Documentation ➔",
+    css: `background: transparent;\ncolor: #0284c7;\nborder: none;\npadding: 8px 12px;\nfont-weight: 600;\nborder-bottom: 2px solid #0284c7;\ncursor: pointer;`
+  },
+  minimalFlatDarkSlate: {
+    html: "Flat Dark Tile",
+    css: `background: #0f172a;\ncolor: #94a3b8;\nborder: none;\npadding: 12px 28px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalGhostSoftText: {
+    html: "Ghost Soft",
+    css: `background: transparent;\ncolor: #64748b;\nborder: none;\npadding: 10px 20px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalPillBorderClean: {
+    html: "Pill Outline",
+    css: `background: transparent;\ncolor: #e2e8f0;\nborder: 1px solid #475569;\npadding: 10px 26px;\nborder-radius: 999px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalAmberOutline: {
+    html: "Amber Outline",
+    css: `background: transparent;\ncolor: #f59e0b;\nborder: 1px solid #f59e0b;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalIndigoOutline: {
+    html: "Indigo Outline",
+    css: `background: transparent;\ncolor: #6366f1;\nborder: 1px solid #6366f1;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalSlateGhost: {
+    html: "Cancel Action",
+    css: `background: transparent;\ncolor: #f1f5f9;\nborder: 1px solid #1e293b;\npadding: 10px 24px;\nborder-radius: 6px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+  minimalSoftBadgeGray: {
+    html: "v2.4.0-beta",
+    css: `background: #1e293b;\ncolor: #94a3b8;\nborder: none;\npadding: 6px 14px;\nborder-radius: 6px;\nfont-size: 12px;\nfont-family: monospace;\ncursor: pointer;`
+  },
+  minimalDashedPurpleDrop: {
+    html: "+ Upload Media",
+    css: `background: transparent;\ncolor: #c084fc;\nborder: 2px dashed #7e22ce;\npadding: 12px 28px;\nborder-radius: 8px;\nfont-weight: 500;\ncursor: pointer;`
+  },
+
+  // ==========================================
+  // 7. CREATIVE GEOMETRIC CLIPS & BADGES (91-105)
+  // ==========================================
+  clipChevronForward: {
+    html: "PROCEED ➔",
+    css: `background: #4338ca;\ncolor: #ffffff;\nborder: none;\npadding: 12px 32px;\nclip-path: polygon(0% 0%, 90% 0%, 100% 50%, 90% 100%, 0% 100%);\nfont-weight: 800;\ncursor: pointer;`
+  },
+  clipRhombusCyan: {
+    html: "RHOMBUS",
+    css: `background: #0369a1;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nclip-path: polygon(10% 0%, 100% 0%, 90% 100%, 0% 100%);\nfont-weight: 700;\ncursor: pointer;`
+  },
+  clipOctagonEmerald: {
+    html: "OCTA_PASS",
+    css: `background: #047857;\ncolor: #ffffff;\nborder: none;\npadding: 12px 28px;\nclip-path: polygon(10px 0, calc(100% - 10px) 0, 100% 10px, 100% calc(100% - 10px), calc(100% - 10px) 100%, 10px 100%, 0 calc(100% - 10px), 0 10px);\nfont-weight: 700;\ncursor: pointer;`
+  },
+  clipDiamondAmber: {
+    html: "DIAMOND CUT",
+    css: `background: #a16207;\ncolor: #ffffff;\nborder: none;\npadding: 12px 32px;\nclip-path: polygon(15px 0, calc(100% - 15px) 0, 100% 50%, calc(100% - 15px) 100%, 15px 100%, 0 50%);\nfont-weight: 900;\ncursor: pointer;`
+  },
+  clipSlantedFireRed: {
+    html: "SPEED_RUN",
+    css: `background: #b91c1c;\ncolor: #ffffff;\nborder: none;\npadding: 12px 30px;\ntransform: skewX(-12deg);\nfont-weight: 800;\ncursor: pointer;`
+  },
+  clipHexagonNodeTeal: {
+    html: "HEXA_NODE",
+    css: `background: #0f766e;\ncolor: #ffffff;\nborder: none;\npadding: 12px 30px;\nclip-path: polygon(10px 0%, calc(100% - 10px) 0%, 100% 50%, calc(100% - 10px) 100%, 10px 100%, 0% 50%);\nfont-weight: 700;\ncursor: pointer;`
+  },
+  clipTrapezoidBlue: {
+    html: "TRAPEZOID",
+    css: `background: #1d4ed8;\ncolor: #ffffff;\nborder: none;\npadding: 12px 32px;\nclip-path: polygon(0 0, 100% 0, 85% 100%, 15% 100%);\nfont-weight: 800;\ncursor: pointer;`
+  },
+  clipParallelOrangeSkew: {
+    html: "PARALLEL",
+    css: `background: #c2410c;\ncolor: #ffffff;\nborder: none;\npadding: 12px 30px;\ntransform: skewX(12deg);\nfont-weight: 800;\ncursor: pointer;`
+  },
+  statusBadgeSuccess: {
+    html: "✔ Verified",
+    css: `background: #064e3b;\ncolor: #34d399;\nborder: 1px solid #059669;\npadding: 8px 18px;\nborder-radius: 20px;\nfont-size: 13px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  statusBadgeWarning: {
+    html: "⚠ Pending",
+    css: `background: #451a03;\ncolor: #fbbf24;\nborder: 1px solid #b45309;\npadding: 8px 18px;\nborder-radius: 20px;\nfont-size: 13px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  statusBadgeDanger: {
+    html: "✖ Failed",
+    css: `background: #450a0a;\ncolor: #fca5a5;\nborder: 1px solid #b91c1c;\npadding: 8px 18px;\nborder-radius: 20px;\nfont-size: 13px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  statusBadgeInfo: {
+    html: "ℹ System Info",
+    css: `background: #0c4a6e;\ncolor: #7dd3fc;\nborder: 1px solid #0284c7;\npadding: 8px 18px;\nborder-radius: 20px;\nfont-size: 13px;\nfont-weight: 600;\ncursor: pointer;`
+  },
+  tagPillWeb3: {
+    html: "# BLOCKCHAIN",
+    css: `background: #312e81;\ncolor: #a5b4fc;\nborder: 1px solid #4338ca;\npadding: 6px 16px;\nborder-radius: 999px;\nfont-size: 12px;\nfont-weight: bold;\ncursor: pointer;`
+  },
+  tagPillLive: {
+    html: "● STREAMING",
+    css: `background: #881337;\ncolor: #fecdd3;\nborder: 1px solid #e11d48;\npadding: 8px 18px;\nborder-radius: 20px;\nfont-size: 13px;\nfont-weight: 800;\ncursor: pointer;`
+  },
+  badgeCountNotifications: {
+    html: "Alerts [5]",
+    css: `background: #1e293b;\ncolor: #f8fafc;\nborder: 1px solid #334155;\npadding: 10px 20px;\nborder-radius: 8px;\nfont-weight: 600;\ncursor: pointer;`
+  }
+  ,
+
+
     roundedPrimary: {
     html: "Rounded Blue",
     css: `background: #2563eb;\ncolor: white;\nborder: none;\npadding: 12px 28px;\nborder-radius: 999px;\ncursor: pointer;\nfont-weight: 600;\ntransition: 0.2s;\nhover: { background: #1d4ed8; }`
